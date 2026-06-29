@@ -1,5 +1,41 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+  background-color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
+
+.card {
+  width: 250px;
+  height: 350px; 
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  font-size: 120px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.card::before {
+  top: 15px;
+  left: 20px;
+  position: absolute;
+}
+
+.card::after {
+  bottom: 15px;
+  right: 20px;
+  position: absolute;
+}
+
+/* Palos */
+.spade::before, .spade::after { content: "♠"; color: black;font-size: 40px; }
+.club::before, .club::after { content: "♣"; color: black;font-size: 40px; }
+.heart::before, .heart::after { content: "♥"; color: red;font-size: 40px; }
+.diamond::before, .diamond::after { content: "♦"; color: red;font-size: 40px; }
